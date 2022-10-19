@@ -1,4 +1,4 @@
-[project workflow](https://github.com/MatveyLinkov/Django-project/actions/workflows/django.yml/badge.svg)
+![project workflow](https://github.com/MatveyLinkov/Django-project/actions/workflows/django.yml/badge.svg)
 ### create virtual environment
 ```bash
 python -m venv venv
