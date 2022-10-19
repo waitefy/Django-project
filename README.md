@@ -1,9 +1,10 @@
 ![project workflow](https://github.com/MatveyLinkov/Django-project/actions/workflows/django.yml/badge.svg)
-### create virtual environment
+# Инструкция по запуску проекта
+## Создать виртуальное окружение
 ```bash
 python -m venv venv
 ```
-### activate virtual environment
+## Активировать виртуальное окружение
 ### Linux/macOS
 ```bash
 source venv/bin/activate
@@ -12,7 +13,7 @@ source venv/bin/activate
 ```bash
 venv\Scripts\activate.bat
 ```
-### run the project
+## Запустить проект
 ```bash
 python lyceum/manage.py runserver
 ```
