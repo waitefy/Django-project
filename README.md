@@ -13,6 +13,12 @@ source venv/bin/activate
 ```bash
 venv\Scripts\activate.bat
 ```
+## Перейти в lyceum/lyceum и создать файл .env с содержимым:
+```bash
+SECRET_KEY=h^z13$qr_s_wd65@gnj7a=xs7t05$w7q8!x_8zsld#
+DEBUG=True
+ALLOWED_HOSTS=127.0.0.1
+```
 ## Запустить проект
 ```bash
 python lyceum/manage.py runserver
