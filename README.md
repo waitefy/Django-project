@@ -13,6 +13,10 @@ source venv/bin/activate
 ```bash
 venv\Scripts\activate.bat
 ```
+## Установить зависимости
+```bash
+pip install -r requirements.txt
+```
 ## Перейти в lyceum/lyceum и создать файл .env с содержимым:
 ```bash
 SECRET_KEY=h^z13$qr_s_wd65@gnj7a=xs7t05$w7q8!x_8zsld#
